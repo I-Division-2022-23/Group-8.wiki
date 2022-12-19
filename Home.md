@@ -1,6 +1,7 @@
 # Introduction
 ## Geek Stackers
 ***
-|SI.No|Name|Residence|Branch|Hobbies|photo|
+|Sl.No|Name|Residence|Branch|Hobbies|Photo|
 |-----|----|---------|------|-------|-----|
 |1|Suvidha Sail|Belgaum|Electrical and Electronics|Singing and Listening to music|<img src="https://user-images.githubusercontent.com/120407536/208382803-51e3ca58-0d1c-4a6e-846b-fece5de2870b.png" width="100">|
+|2|Manish Sabnis|Belgaum|Computer Science (Artificial Intelligence)|Watching movies and series|<img src="https://user-images.githubusercontent.com/115866920/208392037-338f425a-7679-4b12-af6e-38cb0d399ecd.jpeg" width="100">|
