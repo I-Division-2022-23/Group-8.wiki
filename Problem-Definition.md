@@ -25,8 +25,8 @@
 |16|Do you want the machine to be of low maintenance?|Yes||Yes|
 |17|Do you want to main the machine yourself?|Yes|Yes|
 |18|Are you fine with the machine making noise?|No|||Yes|
-|19|Do you want the machine to play music while performing the task?|No|
-|20|What material do you want the machine to be made of ?|Acrylic sheet?|
-|21|Do you want the machine to be app controlled?|No|
-|22|When do you want the machine ready?|Under two months|
+|19|Do you want the machine to play music while performing the task?|No||Yes|
+|20|What material do you want the machine to be made of ?|Acrylic sheet?|||Yes|
+|21|Do you want the machine to be app controlled?|No|yes|
+|22|When do you want the machine ready?|Under two months|||Yes|
 |23|What should be the budget of the machine?|Under Rs. 3000/-|||Yes|
