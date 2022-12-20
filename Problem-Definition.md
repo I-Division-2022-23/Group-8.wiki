@@ -30,3 +30,16 @@
 |21|Do you want the machine to be app controlled?|No|yes|
 |22|When do you want the machine ready?|Under two months|||Yes|
 |23|What should be the budget of the machine?|Under Rs. 3000/-|||Yes|
+
+## Identifying clients objective
+Step1:Prepare a list of design objective
+|SI no|objectives|
+|-----|----------|
+|1|what do you want a staking machine for? |
+|2|do you want storage for your intake|
+|3|should the input method be digital oranalig|
+|4|do you want it to be portal|
+|5|do you want the nuts to be packed in box|
+|6|should it have protection for spikes and drops|
+|7|do you want to maintain the machine yourself|
+|8|do you want the machine to be app controlled|
