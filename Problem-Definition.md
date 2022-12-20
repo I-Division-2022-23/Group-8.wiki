@@ -29,4 +29,4 @@
 |20|What material do you want the machine to be made of ?|Acrylic sheet?|
 |21|Do you want the machine to be app controlled?|No|
 |22|When do you want the machine ready?|Under two months|
-|23|What should be the budget of the machine?|Under Rs. 3000/-|
+|23|What should be the budget of the machine?|Under Rs. 3000/-|||Yes|
