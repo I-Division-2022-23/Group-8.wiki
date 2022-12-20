@@ -20,11 +20,11 @@
 |11|Do you want the nuts to be packed in a box?|Yes|Yes|
 |12|How many nuts should it pack at once in box?|12nuts|||Yes|
 |13|do you want a taped box?|Yes||Yes|
-|!4|Should it have protection from spikes and drops?|Yes|Yes|
+|14|Should it have protection from spikes and drops?|Yes|Yes|
 |15|Do you want it to notify you when the task is done?|Yes||Yes|
 |16|Do you want the machine to be of low maintenance?|Yes||Yes|
 |17|Do you want to main the machine yourself?|Yes|Yes|
-|18|Are you fine with the machine making noise?|No|
+|18|Are you fine with the machine making noise?|No|||Yes|
 |19|Do you want the machine to play music while performing the task?|No|
 |20|What material do you want the machine to be made of ?|Acrylic sheet?|
 |21|Do you want the machine to be app controlled?|No|
