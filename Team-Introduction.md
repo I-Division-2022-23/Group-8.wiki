@@ -1,6 +1,6 @@
 
 # Geek Stackers
-### Hello Everyone, we are Geek Stackers and we are working on the project "Automatic Stacking Machine" under the mentorship of Prof.Krishna Pai. Welcome to our page :)
+Hello Everyone, we are Geek Stackers and we are working on the project "Automatic Stacking Machine" under the mentorship of Prof.Krishna Pai. Welcome to our page :)
 ***
 |Sl.No|Name|Residence|Branch|Hobbies|Photo|
 |-----|----|---------|------|-------|-----|
