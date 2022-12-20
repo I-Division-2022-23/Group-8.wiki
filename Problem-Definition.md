@@ -24,3 +24,5 @@
 |15|Do you want it to notify you when the task is done?|Yes|
 |16|Do you want the machine to be of low maintenance?|Yes|
 |17|Do you want to main the machine yourself?|Yes|
+|18|Are you fine with the machine making noise?|No|
+|19| 
