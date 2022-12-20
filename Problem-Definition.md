@@ -35,7 +35,7 @@
 Step1:Prepare a list of design objective
 |SI no|objectives|
 |-----|----------|
-|1|what do you want a staking machine for? |
+|1| |
 |2|do you want storage for your intake|
 |3|should the input method be digital oranalig|
 |4|do you want it to be portal|
